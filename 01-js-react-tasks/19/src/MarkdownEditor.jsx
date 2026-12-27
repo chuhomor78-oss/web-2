@@ -1,0 +1,22 @@
+import React from 'react';
+import Editor from '@toast-ui/editor';
+
+export default class MarkdownEditor extends React.Component {
+  container = React.createRef();
+  componentDidMount() {
+    this.editor = new Editor({
+      el: this.container.current,
+      hideModeSwitch: true,
+      usageStatistics: false,
+    });
+    this.editor.addHook('change', () =>
+      this.props.onContentChange(this.editor.getMarkdown()),
+    );
+  }
+  componentWillUnmount() {
+    this.editor.destroy();
+  }
+  render() {
+    return <div ref={this.container} />;
+  }
+}

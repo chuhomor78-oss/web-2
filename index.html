@@ -144,7 +144,7 @@
 <li>Если выбрана последняя картинка, то <em>next</em> ведёт на первую. То же самое происходит и <em>prev</em>, но в обратную сторону.</li>
 <li>Первая картинка становится активной. Порядок картинок и их отображение должны сохраняться.</li>
 </ul>
-<p><img src="01-js-react-tasks/9/./public/images/example.gif" /></p>
+
 <p>Начальная вёрстка с данными, которые прогружаются в файле <code>src/index.jsx</code>:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode html"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> id</span><span class="op">=</span><span class="st">&quot;carousel&quot;</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;carousel slide&quot;</span><span class="ot"> data-bs-ride</span><span class="op">=</span><span class="st">&quot;carousel&quot;</span><span class="dt">&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;carousel-inner&quot;</span><span class="dt">&gt;</span></span>
@@ -184,7 +184,7 @@
 <li>Для генерации уникальных значений можно импортировать <code>uniqueId()</code> из библиотеки <code>lodash</code>.</li>
 </ul>
 </details><details><summary>10 · Автоматное программирование</summary><aside>Самопроверка · Какие состояния видит пользователь между двумя кликами?</aside><a href="01-js-react-tasks/10/TASK.md">Исходное условие</a> · <a href="01-js-react-tasks/10/">Папка упражнения</a><p>Реализуйте компонент <code>&lt;Collapse&gt;</code>, который по клику на ссылке отображает или скрывает свое содержимое. Если содержимое скрыто, то клик раскрывает его. И наоборот – если содержимое отображается, то клик скрывает контент. Содержимое передается в компонент через свойство <code>text</code>. За начальное состояние открытости отвечает свойство <code>opened</code>, которое по умолчанию равно <code>true</code>.</p>
-<p><img src="01-js-react-tasks/10/./images/example.gif" /></p>
+
 <div class="sourceCode" id="cb1"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> text <span class="op">=</span> <span class="st">&quot;collapse me&quot;</span><span class="op">;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="op">&lt;</span>Collapse text<span class="op">=</span>{text} opened<span class="op">=</span>{<span class="kw">false</span>} <span class="op">/&gt;;</span></span></code></pre></div>
 <div class="sourceCode" id="cb2"><pre class="sourceCode html"><code class="sourceCode html"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="dt">&gt;</span></span>
@@ -217,7 +217,7 @@
 <li><code>Accept Rules</code> – <code>checkbox</code>, булево значение должно быть приведено к строке</li>
 </ul>
 <p>После сабмита формы появляется таблица, в которой показываются значения всех полей. Из этой формы можно вернуться в редактирование по кнопке <em>Back</em>. При этом все данные должны оказаться на своих местах.</p>
-<p><img src="01-js-react-tasks/11/./images/example.gif" /></p>
+
 <p>Форма:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode html"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">form</span><span class="ot"> name</span><span class="op">=</span><span class="st">&quot;myForm&quot;</span><span class="dt">&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;col-md-6 mb-3&quot;</span><span class="dt">&gt;</span></span>
@@ -323,7 +323,7 @@
 <li>Правая кнопка - добавляет в лог строчку с новым значением равным значению «самой новой существующей записи лога» - 1. Отрицательные значения допустимы.</li>
 </ul>
 <p>При клике на запись в логе она удаляется.</p>
-<p><img src="01-js-react-tasks/12/./images/example.gif" /></p>
+
 <p>Начальный HTML:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode html"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="dt">&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;btn-group font-monospace&quot;</span><span class="ot"> role</span><span class="op">=</span><span class="st">&quot;group&quot;</span><span class="dt">&gt;</span></span>
@@ -354,7 +354,7 @@
 <span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span></code></pre></div>
 <p>Каждое нажатие кнопки добавляет в лог новую строчку сверху. При удалении всех строчек в логе компонент возвращается к изначальному HTML и отсчет начинается заново.</p>
 </details><details><summary>13 · Вложенные компоненты</summary><aside>Самопроверка · Можно ли удалить одну из двух записей с одинаковым текстом?</aside><a href="01-js-react-tasks/13/TASK.md">Исходное условие</a> · <a href="01-js-react-tasks/13/">Папка упражнения</a><p>Реализуйте простой ToDo с возможностью добавлять и удалять заметки.</p>
-<p><img src="01-js-react-tasks/13/./images/example.gif" /></p>
+
 <h2 id="srctodoboxjsx">src/TodoBox.jsx</h2>
 <p>Основной компонент, который выводит форму для добавления новой записи и выводит список заметок на экран.</p>
 <p>Начальный HTML:</p>
@@ -434,7 +434,7 @@
 <span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span>
 <span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;/</span><span class="kw">div</span><span class="dt">&gt;</span></span></code></pre></div>
 </details><details><summary>15 · Контекст (Context API)</summary><aside>Самопроверка · Видят ли соседние вкладки одно и то же активное значение?</aside><a href="01-js-react-tasks/15/TASK.md">Исходное условие</a> · <a href="01-js-react-tasks/15/">Папка упражнения</a><p>В этом задании вам предстоит реализовать вкладки (табы) и переключатель тем для контента внутри вкладок:</p>
-<p><img src="01-js-react-tasks/15/./images/example.gif" /></p>
+
 <h2 id="srcappjsx">src/App.jsx</h2>
 <p>Ознакомьтесь со списком тем. Каждая тема включает в себя класс стилей, который должен присваиваться контенту при переключении темы. Сделайте сохранение выбранной темы в состоянии компонента, по умолчанию выбрана первая тема. Добавьте провайдер для передачи данных контекста. Данные должны содержать всё необходимое для работы: список тем, текущую выбранную тему, метод для изменения темы.</p>
 <p>Реализуйте переключатель вкладок. Можно использовать готовый компонент <a href="https://react-bootstrap.github.io/docs/components/tabs/">Tabs</a> из <code>react-bootstrap</code>.</p>
@@ -476,7 +476,7 @@
 <span id="cb3-16"><a href="#cb3-16" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div>
 </details><details><summary>16 · Virtual Dom</summary><aside>Самопроверка · Что происходит с содержимым окна при закрытии?</aside><a href="01-js-react-tasks/16/TASK.md">Исходное условие</a> · <a href="01-js-react-tasks/16/">Папка упражнения</a><h2 id="srcmodaljsx">src/Modal.jsx</h2>
 <p>Реализуйте компонент <code>&lt;Modal&gt;</code> (модальное окно).</p>
-<p><img src="01-js-react-tasks/16/./images/example.gif" /></p>
+
 <p>Использование:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">export</span> <span class="im">default</span> <span class="kw">class</span> Component <span class="kw">extends</span> React<span class="op">.</span><span class="at">Component</span> {</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  state <span class="op">=</span> { <span class="dt">modal</span><span class="op">:</span> <span class="kw">false</span> }<span class="op">;</span></span>
@@ -551,7 +551,7 @@
 </ul>
 </details><details><summary>17 · Асинхронная обработка</summary><aside>Самопроверка · Как ведёт себя выдача после очистки строки поиска?</aside><a href="01-js-react-tasks/17/TASK.md">Исходное условие</a> · <a href="01-js-react-tasks/17/">Папка упражнения</a><h2 id="srcautocompletejsx">src/Autocomplete.jsx</h2>
 <p>Реализуйте компонент <code>&lt;Autocomplete /&gt;</code>, который представляет собой текстовое поле с автодополнением списка стран. Автодополнение срабатывает только в том случае, если указан хотя бы один символ. Для пустого запроса ничего не выводится.</p>
-<p><img src="01-js-react-tasks/17/./images/example.gif" /></p>
+
 <p>Список стран можно получить, сделав запрос:</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode js"><code class="sourceCode javascript"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">const</span> res <span class="op">=</span> <span class="cf">await</span> axios<span class="op">.</span><span class="fu">get</span>(<span class="st">&quot;/countries&quot;</span><span class="op">,</span> { <span class="dt">params</span><span class="op">:</span> { <span class="dt">term</span><span class="op">:</span> <span class="st">&quot;al&quot;</span> } })<span class="op">;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="bu">console</span><span class="op">.</span><span class="fu">log</span>(res<span class="op">.</span><span class="at">data</span>)<span class="op">;</span> <span class="co">// =&gt; [&quot;Albania&quot;,&quot;Algeria&quot;]</span></span></code></pre></div>
@@ -588,7 +588,7 @@
 <p>Формат ответа — <code>{"id":"1","text":"first task","state":"finished"}</code></p></li>
 <li><p><code>PATCH /api/tasks/:id/activate</code> — переоткрыть завершенную задачу — <code>{"id":"1","text":"first task","state":"active"}</code></p></li>
 </ul>
-<p><img src="01-js-react-tasks/18/./images/example.gif" /></p>
+
 <p>Начальный HTML ниже. При первой загрузке на сервере задач нет(<code>GET /api/tasks</code> возвращает пустой массив):</p>
 <div class="sourceCode" id="cb1"><pre class="sourceCode html"><code class="sourceCode html"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="dt">&lt;</span><span class="kw">div</span><span class="dt">&gt;</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">&lt;</span><span class="kw">div</span><span class="ot"> class</span><span class="op">=</span><span class="st">&quot;mb-3&quot;</span><span class="dt">&gt;</span></span>
@@ -762,9 +762,9 @@
 <p>Доработайте калькулятор суммы покупок так, чтобы в него подгружался список продуктов.</p>
 <p>Используйте асинхронную функцию <code>getProducts()</code> для получения списка продуктов.</p>
 <p>Добавьте в компонент загрузку данных. Данные должны загружаться только один раз при первом рендеринге компонента.</p>
-<p><img src="02-js-react-hooks-tasks/2/./example.gif" /></p>
+
 </details><details><summary>3 · Хук useContext</summary><aside>Самопроверка · Какие компоненты должны обновиться при смене темы?</aside><a href="02-js-react-hooks-tasks/3/TASK.md">Исходное условие</a> · <a href="02-js-react-hooks-tasks/3/">Папка упражнения</a><p>В этом задании нужно доработать функциональность изменения темы.</p>
-<p><img src="02-js-react-hooks-tasks/3/./example.gif" /></p>
+
 <h2 id="srcappjsx">src/App.jsx</h2>
 <p>Ознакомьтесь со списком тем. Каждая тема включает в себя класс стилей, который должен присваиваться контенту при переключении темы. Доработайте провайдер темы так, чтобы он хранил выбранную тему в состоянии и передавал всем компонентом данные для работы (список тем, текущую тему, метод для изменения темы).</p>
 <p>В компонентах <code>Home</code>, <code>Profile</code> и <code>ThemeSwitcher</code> добавьте получение необходимых данных из контекста.</p>
